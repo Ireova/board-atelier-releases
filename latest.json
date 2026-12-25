@@ -1,8 +1,8 @@
 {
   "package": "org.boardatelier.chess.v2",
-  "versionCode": 9,
-  "versionName": "0.9",
-  "url": "https://raw.githubusercontent.com/Ireova/board-atelier-releases/main/Board-Atelier-v9.apk",
-  "sha256": "8f1b421c0ad5a8b551fe563a4fd3e4532e5ab898de595abc59010752eaad9c29",
+  "versionCode": 10,
+  "versionName": "1.0",
+  "url": "https://raw.githubusercontent.com/Ireova/board-atelier-releases/main/Board-Atelier-v10.apk",
+  "sha256": "a19a9ee35612f4f709b1aa9d682ba6d0fa88bee651d2c2ef76541c05a4776f72",
   "size": 123959
 }
